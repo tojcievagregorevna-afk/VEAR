@@ -1,0 +1,289 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #020208;
+  background: linear-gradient(
+    90deg,
+    rgba(2, 2, 8, 1) 0%,
+    rgba(59, 59, 143, 1) 75%,
+    rgba(29, 108, 120, 1) 100%
+  );
+}
+
+.container {
+  width: 100%;
+  max-width: 1920px;
+  margin: 0 auto;
+}
+
+.header {
+  display: flex;
+  gap: 100px;
+  justify-content: center;
+  margin-top: 50px;
+  margin-bottom: 20px;
+}
+
+/* .header-logo img {
+  width: 96px;
+} */
+
+.header-text {
+  display: flex;
+  justify-content: space-between;
+  gap: 50px;
+  padding-left: 300px;
+  color: white;
+}
+
+.header-text h4 {
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.header-text button {
+  width: 132px;
+  height: 42px;
+  border: none;
+  border-radius: 3px;
+  gap: 10px;
+  background-color: white;
+}
+
+/* !virtyal */
+
+.virtyal {
+  display: flex;
+  justify-content: space-between;
+  gap: 50px;
+}
+
+.virtyal-img img {
+  width: 746 px;
+  height: 746 px;
+  margin-top: 90 px;
+}
+
+.virtyal-text {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding-left: 132px;
+  margin-top: 140px;
+}
+
+.virtyal-text h1 {
+  font-weight: 700px;
+  font-size: 58px;
+  line-height: 84px;
+}
+
+.virtyal-text p {
+  font-weight: 500px;
+  font-size: 15px;
+  line-height: 30px;
+  color: rgba(250, 235, 215, 0.679);
+}
+
+.virtyal-button button {
+  width: 135;
+  height: 61;
+  border-radius: 6px;
+  padding-top: 20px;
+  padding-right: 40px;
+  padding-bottom: 20px;
+  padding-left: 40px;
+  gap: 10px;
+}
+
+/* !service */
+
+.service {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.service-start {
+  padding-top: 70px;
+  color: aliceblue;
+  line-height: 50px;
+  justify-items: center;
+}
+
+.service-start h2 {
+  font-weight: 700;
+  font-size: 42px;
+  line-height: 100%;
+}
+
+.service-start p {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 26px;
+  padding-block: 29px;
+}
+
+.blog {
+  width: 370px;
+  height: 336px;
+  border-width: 1px;
+  border-radius: 34px;
+}
+
+.blog-top {
+  display: flex;
+  flex-direction: column;
+  margin-top: 30px;
+  gap: 10px;
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.132);
+}
+
+.blog-top {
+  width: 370px;
+  height: 336px;
+  border-width: 1px;
+  border-radius: 34px;
+}
+
+.blog h3 {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 100%;
+  color: aliceblue;
+}
+
+.blog p {
+  font-weight: 200;
+  font-size: 15px;
+  line-height: 26px;
+  color: rgba(240, 248, 255, 0.641);
+}
+
+/* !complete */
+
+.complete {
+  margin-top: 300px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.complete-img img {
+  width: 590px;
+  height: 600px;
+}
+
+.complete-text {
+  justify-items: center;
+  padding: 100px;
+  display: flex;
+  flex-direction: column;
+}
+
+.complete-text h2 {
+  font-weight: 690;
+  font-size: 42px;
+  line-height: 120%;
+  color: antiquewhite;
+}
+
+.complete-text p {
+  padding-top: 25px;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 26px;
+  color: rgba(240, 248, 255, 0.775);
+}
+
+.comp-button button {
+  width: 99px;
+  height: 31px;
+  border-radius: 4px;
+  border: none;
+}
+
+.comp-button {
+  padding-top: 29px;
+}
+
+/* !every */
+
+.every {
+  margin-top: 100px;
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+}
+
+.every-img img {
+  width: 588px;
+  height: 588px;
+}
+
+.every-text {
+  justify-items: center;
+  padding: 100px;
+  display: flex;
+  flex-direction: column;
+}
+
+.every-text h2 {
+  font-weight: 690;
+  font-size: 42px;
+  line-height: 120%;
+  color: antiquewhite;
+}
+
+.every-text p {
+  padding-top: 25px;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 26px;
+  color: rgba(240, 248, 255, 0.775);
+}
+
+.every-buttom button {
+  width: 99px;
+  height: 31px;
+  border-radius: 4px;
+  border: none;
+}
+
+.every-buttom {
+  padding-top: 29px;
+}
+
+/* !team */
+
+.team-text {
+  padding-top: 70px;
+  color: aliceblue;
+  line-height: 50px;
+  justify-items: center;
+}
+
+.team-text h2 {
+  font-weight: 700;
+  font-size: 42px;
+  line-height: 100%;
+}
+
+.team-text p {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 26px;
+  padding-block: 29px;
+}
+
+.blog-team {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
